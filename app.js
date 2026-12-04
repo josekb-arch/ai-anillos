@@ -88,12 +88,12 @@
 
   // ---- Galería "Conoce nuestro trabajo" (fotos de Littium)
   var grid = $("#workGrid");
-  for (var i = 1; i <= 10; i++) {
+  for (var i = 1; i <= 15; i++) {
     var a = document.createElement("a");
     a.href = "https://littium.com";
     a.target = "_blank";
     a.rel = "noopener";
-    a.innerHTML = '<img src="img/obra' + i + '.jpg" alt="Pieza de Littium" loading="lazy">';
+    a.innerHTML = '<img src="img/obra' + i + '.jpg" alt="Pieza de Littium">';
     grid.appendChild(a);
   }
 
